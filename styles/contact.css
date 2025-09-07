@@ -1,0 +1,59 @@
+.contact {
+  padding: 5em;
+  padding-top: 6em;
+  display: grid;
+  grid-template-columns: 16em 1fr;
+  gap: 2em;
+}
+
+.contact img {
+  height: 16em;
+  width: 16em;
+  object-fit: cover;
+  object-position: bottom;
+  border: 2px solid var(--text); 
+  box-shadow: 0 -.3em var(--text),
+    -.3em 0 var(--text),
+    -.3em -.3em var(--text);
+}
+
+.contact .sub {
+  font-size: 2em;
+  font-weight: 800;
+  margin-bottom: .4em;
+}
+
+.contact .content {
+  font-size: .8em;
+  margin-bottom: .6em;
+}
+
+.contact input {
+  border: none;
+  border-bottom: 2px solid var(--text);
+}
+
+.contact input::placeholder {
+  color: var(--text);
+  font-family: 'Poppins';
+  font-size: .7em;
+}
+
+.contact input:nth-child(5n) {
+  padding-bottom: 1.3em;
+  margin-bottom: .6em;
+}
+
+.contact .left {
+  display: grid;
+}
+
+.contact .left div button {
+  background-color: var(--orange);
+}
+
+.down {
+  background-color: black;
+  color: white;
+  margin-bottom: 0;
+}

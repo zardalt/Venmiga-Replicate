@@ -1,0 +1,90 @@
+.meet {
+  padding: 5em;
+  padding-top: 6em;
+}
+
+.meet .text {
+  width: 60%;
+  margin-bottom: 1.5em;
+}
+
+.meet .text .sub {
+  font-size: 2em;
+  font-weight: 800;
+  margin-bottom: .4em;
+}
+
+.meet .text .content {
+  font-size: .8em;
+  line-height: 1.5em;
+}
+
+.meet .the-man {
+  display: flex;
+  flex-direction: column;
+  padding: 2em;
+  width: 17em;
+  align-items: center;
+  font-size: .7em;
+  text-align: center;
+  border: 2px solid var(--text);
+  box-shadow: 0 .4em var(--text),
+    .4em 0 var(--text),
+    .4em .4em var(--text);
+}
+
+.meet .the-man img {
+  height: 10em;
+  position: relative;
+  width: 10em;
+  margin-bottom: 2em;
+  clip-path: polygon(0 1em, 1em 1em, 1em 0, 9em 0, 9em 1em, 10em 1em, 10em 9em, 9em 9em, 9em 10em, 1em 10em, 1em 9em, 0 9em);
+}
+
+.meet .the-man .name {
+  font-size: 1.4em;
+  font-weight: 800;
+  margin-bottom: .2em;
+}
+
+.meet .flex {
+  display: flex;
+  gap: 5em;
+  width: 100%;
+  justify-content: center;
+}
+
+.meet .images {
+  display: flex;
+  position: relative;
+  align-items: center;
+  border: 2px solid var(--text);
+  width: fit-content;
+  padding: 1em;
+  box-shadow: 0 .4em var(--text),
+    .4em 0 var(--text),
+    .4em .4em var(--text);
+}
+
+.meet .images img {
+  height: 3em;
+  width: 3em;
+  object-fit: cover;
+}
+
+.meet .images .list {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+}
+
+.meet .images .names {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  padding: 1em;
+  font-size: .9em;
+  font-weight: 600;
+}

@@ -1,0 +1,105 @@
+@font-face {
+font-family: 'Poppins';
+src:
+  local('../fonts/Poppins/Poppins-Regular.ttf') format('truetype');
+font-weight: 400;
+font-style: normal;
+}
+
+@font-face {
+font-family: 'Inter';
+src:
+  local('../fonts/Inter/Inter-VariableFont_opsz\,wght.ttf') format('truetype');
+font-weight: 100 800;
+font-style: normal;
+}
+
+nav {
+  display: flex;
+  position: fixed;
+  font-family: 'Poppins', system-ui;
+  grid-template-columns: .5fr 2fr .5fr;
+  right: 0;
+  left: 0;
+  top: 0;
+  background-color: var(--yellow);
+  padding: 1em 2em;
+  align-items: center;
+  justify-content: space-between;
+  height: 4em;
+  z-index: 100;
+  border-bottom: 1px solid rgba(0,0,0,.2);
+}
+
+nav .logo-text img{
+  height: 1.5em;
+}
+
+nav .logo-text {
+  justify-self: start;
+  display: flex;
+  align-items: center;
+  gap: .4em;
+}
+
+nav .nav-section {
+  display: flex;
+  grid-template-columns: repeat(5, 1fr);
+  font-size: .9em;
+  gap: 1em;
+  justify-content: space-between;
+}
+
+nav .nav-section > * {
+  position: relative;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+nav .nav-section > *::after {
+  content: '';
+  position: absolute;
+  height: 2px;
+  border-radius: 2em;
+  background-color: var(--text);
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.15s ease;
+}
+
+nav .nav-section > *:hover::after {
+  transform: scaleX(1);
+}
+
+nav .right-section button, 
+  header .top .ctas button,
+    .creative .right-section .ctas button,
+      .offer .boxes .indi .cta button,
+        .explore .mid div button,
+          .contact .left div button {
+  border-top: 4px solid var(--text);
+  border-bottom: 4px solid var(--text);
+  border-left: 1px solid var(--text);
+  border-right: 1px solid var(--text);
+  font-family: var(--heading-font);
+  padding: .1em 1em;
+  background-color: transparent;
+  cursor: pointer;
+  transition: border 0.15s,
+    padding 0.15s;
+}
+
+nav .right-section button:hover, 
+  header .top .ctas button:hover,
+    .creative .right-section .ctas button:hover,
+      .offer .boxes .indi .cta button:hover,
+        .explore .mid div button:hover,
+          .contact .left div button:hover {
+  border: 1px solid var(--text);
+  padding-top: 4px;
+  padding-bottom: 4px;
+}

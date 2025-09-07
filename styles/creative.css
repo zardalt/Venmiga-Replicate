@@ -1,0 +1,133 @@
+.creative {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 2em;
+}
+
+.creative .image {
+  position: relative;
+  padding-left: 4em;
+  margin-right: 2em;  
+}
+
+.creative .image .team{
+  width: 15em;
+  height: 15em;
+  object-fit: cover;
+  border: 2px solid var(--text);
+  box-shadow: 0 .4em 0 var(--text),
+    -.4em .4em 0 var(--text),
+      -.4em 0 0 var(--text);
+}
+
+.creative .image .ven-logo {
+  width: 3em;
+  position: absolute;
+  top: -1em;
+  right: 0em;
+  background-color: white;
+  border-left: 2px solid var(--text);
+  border-bottom: 2px solid var(--text);
+}
+
+.creative .image .right{
+  position: absolute;
+  background-color: white;
+  top: -1.5em;
+  right: 2.5em;
+  height: 1.5em;
+  width: 1em;
+}
+
+.creative .image .bottom {
+  position: absolute;
+  background-color: white;
+  top: 1.8em;
+  right: -.5em;
+  height: .4em;
+  width: 1em;
+}
+
+.creative .image .years {
+  position: absolute;
+  left: -2em;
+  top: -6em;
+}
+
+.creative .image p {
+  position: absolute;
+  top: .3em;
+  transform: rotate(-45deg);
+  left: .5em;
+  font-size: .8em;
+  font-weight: 900;
+}
+
+.creative .image .star {
+  position: absolute;
+  left: -2em;
+  bottom: -6em;
+  background-color: red;
+  opacity: .4;
+  display: none;
+}
+
+.creative .right-section {
+  display: flex;
+  flex-direction: column;
+  padding-right: 3em;
+}
+
+.creative .right-section h2 {
+  font-size: 1.7em;
+  font-weight: 800;
+  margin: 0;
+}
+
+.creative .right-section .content {
+  font-size: .6em;
+  line-height: 1.4em;
+  margin-top: 1em;
+}
+
+.creative .right-section .feats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: .7em;
+  gap: .8em;
+}
+
+.creative .right-section .feats .indi .img {
+  height: 2em;
+  display: flex;
+  align-items: center;
+}
+
+.creative .right-section .feats .indi .img img{
+  height: 100%;
+}
+
+.creative .right-section .feats .indi .title {
+  font-size: .8em;
+  color: var(--blue);
+  font-weight: 500;
+}
+
+.creative .right-section .feats .indi .content {
+  font-size: .5em;
+  margin-top: .4em;
+}
+
+.creative .right-section .feats .indi .img .team {
+  height: 1em;
+}
+
+.creative .right-section .ctas {
+  margin-top: 1em;
+  display: flex;
+  gap: 1em;
+}
+
+.creative .right-section .ctas button:nth-child(-n + 1) {
+  background-color: var(--orange);
+}

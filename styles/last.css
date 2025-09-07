@@ -1,0 +1,43 @@
+.last {
+  background-color: var(--gray);
+  padding: 5em;
+  padding-top: 6em;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  font-size: .7em;
+}
+
+.last .right {
+  display: grid;
+}
+
+.last .right .logo-text {
+  display: flex;
+  font-size: .8rem;
+  align-items: center;
+  gap: .4em;
+  margin-bottom: .8em;
+}
+
+.last .right .logo-text img{
+  height: 2em;
+}
+
+.last .right .mid {
+  font-size: .7rem;
+  margin-bottom: 1.3em;
+  width: 80%;
+}
+
+.last .info {
+  display: grid;
+  gap: .2em;
+} 
+
+.last .info .con {
+  font-size: .9rem;
+}
+
+.last .info .email, .last .info .con {
+  font-weight: 600;
+}

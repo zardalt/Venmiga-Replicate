@@ -1,0 +1,52 @@
+.max {
+  padding: 5em;
+  padding-top: 6em;
+  margin-bottom: 0;
+}
+
+.max .text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.max .text .sub, .max .text .content {
+  margin-bottom: 0.7em;
+  width: 70%;
+}
+
+.max .text .charts {
+  display: flex;
+  width: 50%;
+  height: 50%;
+  align-self: center;
+  border: 2px solid var(--text);
+  box-shadow: 0 .4em var(--text),
+    .4em 0 var(--text),
+    .4em .4em var(--text);
+  padding-bottom: 2em;
+  margin-top: 1em;
+}
+
+.max .text .charts div {
+  display: flex;
+  flex-direction: column;
+}
+
+.max .text .charts div p{
+  align-self: center;
+  font-family: var(--heading-font);
+  font-weight: 600;
+}
+
+.max .text .charts .switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 20%;
+  align-self: center;
+  margin-block: 0;
+}
+
+.max .text .charts .switch li:nth-child(n + 2) {
+  color: gray;
+}

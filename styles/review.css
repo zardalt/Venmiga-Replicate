@@ -1,0 +1,110 @@
+.review {
+  padding: 5em;
+  padding-top: 6em;
+  background-color: var(--yellow);
+  position: relative;
+}
+
+.topQ, .bottomQ {
+  height: 2em;
+  position: absolute;
+}
+
+.topQ {
+  top: -.5em;
+  right: -.1em;
+  clip-path: polygon(0em .5em, 2em .5em, 2em 2em, 0 2em)
+}
+
+.bottomQ {
+  transform: rotate(180deg);
+  bottom: -.5em;
+  left: -.1em;
+  clip-path: polygon(0em .5em, 2em .5em, 2em 2em, 0 2em);
+}
+
+.review .sub {
+  font-size: 2em;
+  width: 60%;
+  font-weight: 800;
+  margin-bottom: .6em;
+}
+
+.review .mid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 60% 40%;
+  margin-bottom: 4em;
+}
+
+.review .mid .content{
+  font-size: .8em;
+}
+
+.review .mid .direct {
+  justify-self: end;
+  display: flex;
+  flex-wrap:wrap;
+  justify-content: end;
+  align-content: end;
+  gap: .4em;
+}
+
+.review .mid .direct div {
+  font-size: 1.2em;
+  font-weight: 800;
+  padding: .1em .4em;
+  border: 2px solid var(--text);
+  cursor: pointer;
+}
+
+.review .mid .direct div:hover {
+  background-color: var(--text);
+  color: white;
+}
+
+.review .words {
+  position: relative;
+  width: 37em;
+}
+
+.review .words img {
+  height: 10em;
+  width: 8em;
+  object-fit: cover;
+  box-shadow: -0.3em 0 var(--text),
+    0 -0.3em var(--text),
+    -0.3em -0.3em var(--text);
+}
+
+.review .words .para {
+  position: absolute;
+  bottom: .25em;
+  background-color: var(--yellow);
+  padding: .3em;
+  font-family: var(--heading-font);
+  border: 2px solid var(--text);
+  left: 6em;
+  width: 30em;
+}
+
+.review .words div canvas {
+  transform: rotate(-20deg);
+  position: absolute;
+  right: -4em;
+  bottom: -4em;
+}
+
+.review .words .anita {
+  border: none;
+  background-color: transparent;
+  width: fit-content;
+  padding: 0;
+  transform: rotate(-20deg);
+  position: absolute;
+  right: -3.1em;
+  bottom: .7em;
+  color: white;
+  font-size: .8em;
+  font-weight: 600;
+}

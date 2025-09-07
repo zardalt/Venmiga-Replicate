@@ -1,0 +1,72 @@
+.explore {
+  padding: 5em;
+  background-color: var(--yellow);
+  padding-top: 6em;
+}
+
+.explore .sub {
+  width: 60%;
+  margin-bottom: .8em;
+}
+
+.explore .sub p {
+  font-size: 2em;
+  font-weight: 800;
+}
+
+.explore .mid {
+  display: grid;
+  grid-template-columns: 60% 40%;
+  margin-bottom: 3em;
+}
+
+.explore .mid p {
+  font-size: .8em;
+  line-height: 1.5em;
+}
+
+.explore .mid div {
+  display: flex;
+  width: 100%;
+  justify-content: end;
+  align-self: end;
+}
+
+.explore .mid div button {
+  background-color: var(--white);
+}
+
+.explore .projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5em;
+}
+
+.explore .projects .indi {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  background-color: var(--color);
+  color: white;
+  font-size: 1em;
+  padding: 1.5em;
+  font-weight: 800;
+  position: relative;
+}
+
+.explore .projects .indi p {
+  margin-bottom: 1.3em;
+  justify-self: start;
+}
+
+.explore .projects .indi div {
+  flex: 1;
+  display: flex;
+  align-items: end;
+}
+
+.explore .projects .indi div img {
+  height: 10em;
+  object-fit: cover;
+}

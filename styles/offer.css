@@ -1,0 +1,60 @@
+.offer {
+  padding-left: 5em;
+  padding-right: 5em;
+  margin-bottom: 4em;
+}
+
+.offer .grid, .max .text {
+  width: 53%;
+  margin-bottom: 2em;
+}
+
+.offer .grid .sub, .max .text .sub {
+  font-size: 2em;
+  font-weight: 1000;
+  margin-bottom: .7em;
+}
+
+.offer .grid .content, .max .text .content {
+  font-size: .9em;
+  line-height: 1.5em;
+}
+
+.offer .boxes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2em;
+}
+
+.offer .boxes .indi {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid var(--text);
+  padding: 1em;
+  gap: .6em;
+  box-shadow: 0 .4em 0 var(--text),
+    .4em .4em 0 var(--text),
+      .4em 0 0 var(--text);
+}
+
+.offer .boxes .indi .sub {
+  font-weight: 1000;
+  font-size: 1.2em;
+}
+
+.offer .boxes .indi .content {
+  font-size: .8em;
+}
+
+.offer .boxes .indi .img-div img {
+  height: 2.2em;
+}
+
+.offer .boxes .indi:nth-child(2n + 2) .cta button {
+  background-color: var(--orange);
+}
+
+hr {
+  border: 1px solid var(--text);
+  margin: 0;
+}

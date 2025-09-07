@@ -1,0 +1,47 @@
+@font-face {
+font-family: 'Poppins';
+src:
+  local('../fonts/Poppins/Poppins-Regular.ttf') format('truetype');
+font-weight: 400;
+font-style: normal;
+}
+
+@font-face {
+font-family: 'Inter';
+src:
+  local('../fonts/Inter/Inter-VariableFont_opsz\,wght.ttf') format('truetype');
+font-weight: 100 800;
+font-style: normal;
+}
+
+:root {
+--heading-font: 'Poppins';
+--body-font: 'Inter';
+--yellow: #f5db6d;
+--blue: #18a7ff;
+--orange: #fc7941;
+--purple: #6c30de;
+--green: #9bba00;
+--text: #2d2c2d;
+--white: #FFFFFF;
+--gray: #dae0de;
+}
+
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+overflow-x: hidden;
+}
+
+html {
+font-size: 16px;
+font-family: 'Inter', system-ui;
+color: var(--text);
+}
+
+p {
+margin: 0;
+}
