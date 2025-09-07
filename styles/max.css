@@ -26,6 +26,7 @@
     .4em .4em var(--text);
   padding-bottom: 2em;
   margin-top: 1em;
+  width: fit-content;
 }
 
 .max .text .charts div {

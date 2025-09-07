@@ -41,3 +41,43 @@
 .last .info .email, .last .info .con {
   font-weight: 600;
 }
+
+
+
+@media (width < 671px) {
+  html {
+    font-size: 10px;
+  }
+  nav .nav-section {
+    display: none;
+  }
+}
+
+@media (width < 732px) {
+  header .left{
+    display: none;
+  }
+  .creative .image {
+    display: none;
+  }
+
+  .review .words div canvas {
+    display: none;
+  }
+
+  .review .words .anita {
+    display: none;
+  }
+}
+
+@media (width < 1200px) {
+  .explore .projects {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (width < 820px) {
+  .explore .projects {
+    grid-template-columns: 1fr;
+  }
+}
