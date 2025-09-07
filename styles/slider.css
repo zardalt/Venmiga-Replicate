@@ -27,7 +27,7 @@ font-style: normal;
 .slider div {
   display: flex;
   align-items: center;
-  width: 100%;
+  width: max-content;
   height: 100%;
   gap: 1em;
   animation: go-left 10s linear infinite;
@@ -48,6 +48,6 @@ font-style: normal;
     transform: translateX(0);
   }
   100% {
-    transform: translateX(-89.5%);
+    transform: translateX(-25.2%);
   }
 }
